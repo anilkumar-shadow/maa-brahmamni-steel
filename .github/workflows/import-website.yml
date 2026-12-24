@@ -1,0 +1,35 @@
+name: Import MAA BRAHMAMNI STEEL website
+
+on:
+  push:
+    paths:
+      - "MAA_BRAHMAMNI_STEEL_SEO_PERFORMANCE_V3-1.zip"
+
+permissions:
+  contents: write
+
+jobs:
+  extract-and-commit:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Extract website package into repository root
+        run: |
+          mkdir -p /tmp/maa-site
+          unzip -q "MAA_BRAHMAMNI_STEEL_SEO_PERFORMANCE_V3-1.zip" -d /tmp/maa-site
+          cp -a /tmp/maa-site/. .
+          rm "MAA_BRAHMAMNI_STEEL_SEO_PERFORMANCE_V3-1.zip"
+
+      - name: Commit extracted website files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if ! git diff --cached --quiet; then
+            git commit -m "Import MAA BRAHMAMNI STEEL website source"
+            git push
+          fi
