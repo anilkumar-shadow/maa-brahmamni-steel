@@ -13,15 +13,20 @@ jobs:
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
-        with:
-          fetch-depth: 0
 
-      - name: Extract website package into repository root
+      - name: Extract uploaded website ZIP
         run: |
+          ZIP_FILE="$(find . -maxdepth 1 -type f -iname '*.zip' -print -quit)"
+          if [ -z "$ZIP_FILE" ]; then
+            echo "No ZIP file found in repository root."
+            ls -la
+            exit 1
+          fi
+          echo "Extracting: $ZIP_FILE"
           mkdir -p /tmp/maa-site
-          unzip -q "MAA_BRAHMAMNI_STEEL_SEO_PERFORMANCE_V3-1.zip" -d /tmp/maa-site
+          unzip -q "$ZIP_FILE" -d /tmp/maa-site
           cp -a /tmp/maa-site/. .
-          rm "MAA_BRAHMAMNI_STEEL_SEO_PERFORMANCE_V3-1.zip"
+          rm "$ZIP_FILE"
 
       - name: Commit extracted website files
         run: |
