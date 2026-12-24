@@ -1,9 +1,8 @@
 name: Import MAA BRAHMAMNI STEEL website
 
 on:
+  workflow_dispatch:
   push:
-    paths:
-      - "MAA_BRAHMAMNI_STEEL_SEO_PERFORMANCE_V3-1.zip"
 
 permissions:
   contents: write
