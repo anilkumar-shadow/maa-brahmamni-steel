@@ -1,0 +1,36 @@
+MAA BRAHMAMNI STEEL – SEO + CUSTOM DOMAIN UPDATE
+
+This update preserves the existing homepage design, adds local SEO copy and FAQs to the 8 crawlable product/category landing pages, and updates canonical tags, social URLs, structured data, sitemap.xml and robots.txt to the custom domain https://maabrahmanisteel.online/.
+
+PUBLISH TO NETLIFY
+1. Extract this ZIP.
+2. Website files are directly in the extracted folder; index.html is at the ZIP root.
+3. Upload/deploy the CONTENTS of the extracted folder so index.html is at the published site root.
+4. Do not upload the ZIP itself or add an extra nested folder level.
+5. After deployment, test the homepage, /sitemap.xml, and each category URL.
+6. In Google Search Console, submit sitemap.xml once. Use URL Inspection on the homepage and category pages; request indexing gradually if needed.
+
+IMPORTANT
+- The supplied source contains 8 categories, not 9. No unverified ninth category was invented.
+- Google decides which pages appear and their ranking; indexing and ranking are not guaranteed.
+- Confirm the public contact details, WhatsApp number, address and map pin before publishing.
+- Do not share Google verification tokens publicly. The existing verification tag has been preserved.
+
+SEO METADATA UPDATE
+- Homepage title and description now clearly mention stainless steel and glass railing in Pune.
+- Product pages include social preview image metadata and structured data for WebPage, BreadcrumbList and Service.
+- Homepage LocalBusiness structured data includes Pune service area and the listed product expertise.
+- These changes help search engines understand the site's pages; they do not guarantee ranking or a particular search position.
+
+KEYWORD MAP
+- The ZIP root contains SEO-KEYWORD-MAP-250.txt with 250 researched target phrases grouped by relevant product/category and local buyer intent.
+- This is a planning map, not a block of keywords to paste into a meta-keywords tag. Use phrases naturally and only where relevant.
+- No search-volume figures or ranking guarantees are claimed.
+
+
+ADDITIONAL 10-DESIGN PRODUCT GALLERY
+- A new, separate gallery has been placed immediately above the Product Rate Calculator.
+- Existing 8 categories, category landing pages, existing images, existing rates and calculator have been retained.
+- New product image assets are in /assets/new-products-2026/.
+- The homepage includes visible descriptions, supplied material details, rates, local search phrases and descriptive image ALT text for all 10 designs.
+- An ItemList structured-data block describes the additional services. It does not guarantee Google indexing or ranking.

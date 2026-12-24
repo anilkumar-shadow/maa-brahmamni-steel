@@ -1,0 +1,31 @@
+MAA BRAHMAMNI STEEL — SEO VERSION 2.0
+
+WHAT CHANGED
+- Preserved the supplied homepage design, Google verification meta tag, supplied contact details, rate calculator, existing product categories and existing product images.
+- Added two broad, crawlable landing pages:
+  /stainless-steel-railing/
+  /glass-railing/
+- Added contextual search phrases, readable product information and FAQs to the existing eight category pages.
+- Improved descriptive ALT text for product photos.
+- Added cross-links from the homepage and product pages.
+- Updated sitemap.xml with the two new pages.
+- Added homepage cross-links to the two new service pages.
+- Kept keyword phrases in natural page copy; did not rely on a meta-keywords tag or repeat unrelated terms.
+
+DEPLOY
+1. Extract this ZIP.
+2. Upload/deploy the CONTENTS of this folder to the Netlify site root (index.html must be at the root).
+3. Do not upload the ZIP's parent folder as an extra nested folder.
+4. Test:
+   https://maabrahmanisteel.online/
+   https://maabrahmanisteel.online/sitemap.xml
+   https://maabrahmanisteel.online/stainless-steel-railing/
+   https://maabrahmanisteel.online/glass-railing/
+   and all existing category URLs.
+5. In Google Search Console, submit https://maabrahmanisteel.online/sitemap.xml. Inspect the two new page URLs and request indexing. Google controls indexing and rankings; no position is guaranteed.
+
+IMPORTANT
+- The source ZIP included eight product categories; the two new pages are umbrella service pages, not invented product categories.
+- Confirm phone, WhatsApp, address, GST details and all listed rates before publishing.
+- The supplied Google verification tag has been preserved. Do not share verification tokens publicly.
+- Product image ALT text describes the category and photo as a reference; it does not claim the image depicts unverified material details.

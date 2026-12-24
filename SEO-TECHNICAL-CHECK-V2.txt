@@ -1,0 +1,20 @@
+MAA BRAHMAMNI STEEL — TECHNICAL SEO CHECK (V2)
+
+Changes in this pass:
+- Standardized English page language declarations to en-IN on the pages that declared only en.
+- Removed redundant duplicate twitter:card=summary declarations where summary_large_image was already present.
+- Preserved canonical URLs, page titles, product copy, product names, prices, images, design, calculator, scripts, and existing internal links.
+
+Checks performed on this archive:
+- 21 HTML pages present.
+- sitemap.xml and product-image-sitemap.xml are valid XML.
+- All 21 sitemap page URLs map to a page in this archive.
+- All local HTML navigation links and fragment targets resolve within the archive.
+- JSON-LD script blocks parse as valid JSON.
+- robots.txt references both sitemap files.
+
+Deployment reminder:
+- This archive is a site bundle. Extract it and deploy the CONTENTS at the website publish root so index.html is at the root.
+- Do not upload until you have checked that the current live site and hosting publish directory match this archive.
+- After deployment, open the sitemap URLs and inspect representative product pages on mobile. Then submit the sitemap in Google Search Console.
+- Google decides crawling, indexing and ranking; no ranking position is guaranteed.

@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://maabrahmanisteel.online/sitemap.xml
+Sitemap: https://maabrahmanisteel.online/product-image-sitemap.xml

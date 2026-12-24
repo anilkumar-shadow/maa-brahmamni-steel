@@ -1,0 +1,20 @@
+MAA BRAHMAMNI STEEL — PERFORMANCE & IMAGE LAYOUT V3
+
+Changes in this pass:
+- Added intrinsic width and height attributes to local product/category images where source dimensions were available, helping browsers reserve layout space and reduce layout shifts.
+- Added decoding=async to local images.
+- Set the single main product image on individual product-detail pages to eager loading with high fetch priority; retained lazy loading for non-primary gallery images.
+- Preserved original image files, product names, rates, copy, design, calculator, links, URLs, structured data, verification tag and sitemap files.
+
+Archive checks:
+- HTML pages processed: 21
+- Local images with dimensions verified: 99
+- Main product images prioritized: 10
+- HTML files updated: 21
+- Local image paths that could not be dimension-checked: 0
+
+Important:
+- This is a source-bundle improvement, not a live-site deployment.
+- Deploy only after backing up the current Netlify publish directory and confirming this archive is the intended complete version.
+- After deployment, test the homepage and product pages on mobile, then check PageSpeed Insights / Core Web Vitals.
+- Image compression/conversion was intentionally not applied, to preserve the supplied original photos and visual quality.

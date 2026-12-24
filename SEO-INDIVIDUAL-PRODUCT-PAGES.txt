@@ -1,0 +1,41 @@
+MAA BRAHMAMNI STEEL — INDIVIDUAL PRODUCT SEO PAGES
+
+WHAT WAS ADDED
+- 10 separate, crawlable product detail URLs for the 10 new designs already present in the December 2026 gallery.
+- Each page has a unique SEO title, meta description, canonical URL, Open Graph/Twitter image metadata, descriptive image ALT text, visible product description, local search phrases, indicative rate, contact CTA, Product JSON-LD and BreadcrumbList JSON-LD.
+- Homepage gallery cards now link to their matching full product detail pages.
+- sitemap.xml now lists 21 URLs total (homepage + 10 existing category pages + 10 new individual product pages).
+- product-image-sitemap.xml lists the product-page images, image titles and captions.
+- robots.txt references both sitemap files.
+- Existing 8 categories, gallery, images, rates, calculator, contact buttons and existing category landing pages are retained.
+
+NEW PRODUCT URLS
+1. https://maabrahmanisteel.online/wood-finish-glass-staircase-balcony-railing/
+2. https://maabrahmanisteel.online/sagwan-wood-glass-staircase-railing/
+3. https://maabrahmanisteel.online/gold-pvd-glass-staircase-railing/
+4. https://maabrahmanisteel.online/geometric-stainless-steel-staircase-railing/
+5. https://maabrahmanisteel.online/jindal-ss-202-pipe-staircase-railing/
+6. https://maabrahmanisteel.online/ss-304-butterfly-balcony-railing/
+7. https://maabrahmanisteel.online/jindal-ss-304-d-bracket-glass-balcony-railing/
+8. https://maabrahmanisteel.online/pikot-bracket-12mm-glass-balcony-railing/
+9. https://maabrahmanisteel.online/black-pvd-glass-staircase-railing/
+10. https://maabrahmanisteel.online/stainless-steel-chinese-nasta-counter/
+
+DEPLOY
+1. Extract this ZIP.
+2. Upload/deploy the CONTENTS of the extracted folder to the existing Netlify site. index.html must be at the published root.
+3. Do not upload the ZIP itself or put the site in an extra nested folder.
+4. After deployment, open the homepage and each product URL to confirm they load.
+
+GOOGLE SEARCH CONSOLE
+1. Open the verified property for https://maabrahmanisteel.online/.
+2. Open Sitemaps and submit: sitemap.xml. The image sitemap is referenced in robots.txt; it may also be submitted separately as product-image-sitemap.xml if Search Console accepts it.
+3. Use URL Inspection on the 10 new product URLs and select Request Indexing. Submit gradually if Google limits requests.
+4. Check Page indexing and the Sitemaps report over the following days/weeks.
+5. Check Google Images by searching the exact product names and the site domain after pages are crawled.
+
+IMPORTANT
+- These are SEO and crawlability improvements, not a promise of top ranking, indexing, image-pack placement or a product rich result. Google independently decides what to index and display.
+- Image visibility depends on crawling, image relevance, page quality, competition and Google's systems. ALT text describes the actual photo; it is not a keyword-stuffing field.
+- Rates shown are the supplied indicative rates and final quotations must be confirmed after measurements and specification review.
+- Only the 10 product designs in the supplied December 6 website package were available to create individual pages. The package's 250-keyword map has been retained; phrases were used only where relevant to each design.
